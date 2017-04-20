@@ -18,7 +18,3 @@ Donate to our [paypal](https://paypal.me/ardentbot) or pledge on our [patreon](h
 
 ### ArdentLang (Custom command Java wrapper)
 Coming soon
-$ NODE_ENV=production node app
-```
-
-### Plugins
