@@ -1,12 +1,5 @@
 # Ardent Wiki
-Ardent is an administration and music bot with fun server features such as Discord Tinder, that's also in multiple languages.
-    
-Current Mature Language List:
-  - English
-  - French
-  - Dutch
-  - Serbian (Cyrillic)
-
+Ardent is an administration and music bot with fun server features such as Discord Tinder and fun games to earn Ardent cash.
 # I want to help develop the bot. How?
 Clone the `3.0.1` branch and submit pull requests - join our [server](https://ardentbot.tk/guild) if you want to become one of our developers.
 
